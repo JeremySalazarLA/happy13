@@ -1,0 +1,323 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Currículum Profesional | Desarrollador</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-k7o3S7+4weZJd+9CyQ1kXSgJQYKtSsxA+nOmnFVGgqV8i5pOT2AYStQOzDdOI+U5Jr45z0k6Z7X2Gz7bJ6Y1lw=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <div class="page-loader" aria-hidden="true"></div>
+  <header class="header">
+    <div class="brand">
+      <span class="brand-icon">&#10022;</span>
+      <div>
+        <p class="brand-label">Portafolio</p>
+        <!-- Nombre editable -->
+        <h1 class="brand-name">Jerem Herrera</h1>
+      </div>
+    </div>
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="#hero">Inicio</a>
+      <a href="#about">Sobre mí</a>
+      <a href="#skills">Habilidades</a>
+      <a href="#projects">Proyectos</a>
+      <a href="#education">Educación</a>
+      <a href="#contact">Contacto</a>
+    </nav>
+    <button class="btn btn-outline" id="navToggle" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <a class="btn btn-primary" href="#contact">Contactar</a>
+  </header>
+
+  <main>
+    <section id="hero" class="hero animate-on-scroll fade-right"> 
+      <div class="hero-content">
+        <p class="eyebrow">Desarrollador Senior</p>
+        <!-- Nombre editable -->
+        <h2>Jerem Herrera</h2>
+        <!-- Cargo editable -->
+        <p class="hero-subtitle">Especialista en Java, Android y soluciones empresariales</p>
+        <!-- Frase editable -->
+        <p class="hero-description">
+          Combino enfoque analítico y diseño elegante para construir aplicaciones confiables, escalables y
+          centradas en el usuario.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-secondary" href="#projects">Ver proyectos</a>
+          <a class="btn btn-outline" href="assets/docs/cv.pdf" download>Descargar CV</a>
+          <a class="btn btn-primary" href="#contact">Contactar</a>
+        </div>
+        <div class="hero-metrics">
+          <div>
+            <strong>+8</strong>
+            <span>Años de experiencia</span>
+          </div>
+          <div>
+            <strong>30+</strong>
+            <span>Proyectos entregados</span>
+          </div>
+          <div>
+            <strong>100%</strong>
+            <span>Compromiso profesional</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card__top">
+          <p class="hero-card__label">Perfil</p>
+          <p class="hero-card__value">Enfoque Full-Stack</p>
+        </div>
+        <ul>
+          <li><i class="fa-solid fa-circle"></i> Arquitectura de soluciones</li>
+          <li><i class="fa-solid fa-circle"></i> Desarrollo móvil y backend</li>
+          <li><i class="fa-solid fa-circle"></i> Mentoring técnico</li>
+        </ul>
+        <div class="hero-card__footer">
+          <span>Actualizado: marzo 2026</span>
+          <button class="btn btn-text">Ver más</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="panel animate-on-scroll fade-left">
+      <div class="section-heading">
+        <p class="section-eyebrow">Sobre mí</p>
+        <h3>Construyo software elegante y confiable</h3>
+      </div>
+      <div class="panel-grid">
+        <div class="panel-text">
+          <!-- Texto editable -->
+          <p>
+            Soy un desarrollador apasionado por crear soluciones que combinan rendimiento y experiencia de usuario. Dominar
+            tecnologías como Java, PHP y JavaScript me permite liderar proyectos de punta a punta, desde la definición de
+            arquitectura hasta la entrega continua. Me enfoco en aprendizaje constante, pensamiento crítico y resolución
+            efectiva de problemas.
+          </p>
+          <p>
+            Trabajo estrechamente con equipos multidisciplinarios para garantizar calidad, seguridad y escalabilidad en cada
+            entrega. Me adapto rápido a nuevos retos y disfruto creando productos que marcan la diferencia para los clientes.
+          </p>
+        </div>
+        <div class="panel-info">
+          <div>
+            <h4>Fortalezas</h4>
+            <p>Aprendizaje rápido · Resolución de problemas · Trabajo colaborativo · Desarrollo de apps</p>
+          </div>
+          <ul>
+            <li><i class="fa-solid fa-laptop-code"></i> Tecnología + estrategia</li>
+            <li><i class="fa-solid fa-brain"></i> Pensamiento estructurado</li>
+            <li><i class="fa-solid fa-rocket"></i> Entregas con impacto</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="panel animate-on-scroll fade-right">
+      <div class="section-heading">
+        <p class="section-eyebrow">Habilidades</p>
+        <h3>Tecnologías clave</h3>
+      </div>
+      <div class="skills-grid">
+        <!-- Cada tarjeta editable -->
+        <article>
+          <h4>Java</h4>
+          <p>Desarrollo backend y microservicios.</p>
+          <div class="skill-bar">
+            <span style="width: 95%"></span>
+          </div>
+        </article>
+        <article>
+          <h4>Android Studio</h4>
+          <p>Apps con UI nativa, pruebas y rendimiento.</p>
+          <div class="skill-bar">
+            <span style="width: 90%"></span>
+          </div>
+        </article>
+        <article>
+          <h4>PHP</h4>
+          <p>Integración con APIs y plataformas legacy.</p>
+          <div class="skill-bar">
+            <span style="width: 85%"></span>
+          </div>
+        </article>
+        <article>
+          <h4>MySQL</h4>
+          <p>Modelado relacional y optimización de consultas.</p>
+          <div class="skill-bar">
+            <span style="width: 88%"></span>
+          </div>
+        </article>
+        <article>
+          <h4>HTML / CSS</h4>
+          <p>Interfaces adaptativas y modernas.</p>
+          <div class="skill-bar">
+            <span style="width: 92%"></span>
+          </div>
+        </article>
+        <article>
+          <h4>JavaScript</h4>
+          <p>Interactividad y automatización.</p>
+          <div class="skill-bar">
+            <span style="width: 90%"></span>
+          </div>
+        </article>
+        <article>
+          <h4>Git</h4>
+          <p>Flujo colaborativo y versiones limpias.</p>
+          <div class="skill-bar">
+            <span style="width: 96%"></span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="panel animate-on-scroll fade-left">
+      <div class="section-heading">
+        <p class="section-eyebrow">Experiencia</p>
+        <h3>Proyectos destacados</h3>
+      </div>
+      <div class="project-grid">
+        <!-- Cada card editable -->
+        <article>
+          <div class="project-head">
+            <h4>Plataforma de logística inteligente</h4>
+            <span>2025 · Java · Spring Boot</span>
+          </div>
+          <p>Implementé microservicios resilientes, conecté APIs y mejoré tiempos de respuesta en un 40%.</p>
+          <ul>
+            <li>Tecnologías: Java, MySQL, Kafka, Docker.</li>
+            <li>Resultado: Migración exitosa y monitoreo 24/7.</li>
+          </ul>
+        </article>
+        <article>
+          <div class="project-head">
+            <h4>Aplicación móvil financiera</h4>
+            <span>2024 · Android · Firebase</span>
+          </div>
+          <p>Guié el desarrollo completo del ciclo móvil con énfasis en UX y seguridad.</p>
+          <ul>
+            <li>Tecnologías: Android Studio, Kotlin, Firebase Auth.</li>
+            <li>Resultado: 4.9⭐ en la tienda y 15k descargas.</li>
+          </ul>
+        </article>
+        <article>
+          <div class="project-head">
+            <h4>Portal de servicios para clientes</h4>
+            <span>2023 · PHP · Laravel</span>
+          </div>
+          <p>Modernicé la experiencia web con arquitectura modular y despliegues automatizados.</p>
+          <ul>
+            <li>Tecnologías: PHP, Laravel, Redis, GitLab CI.</li>
+            <li>Resultado: Reducción del backlog en 60%.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" class="panel animate-on-scroll fade-right">
+      <div class="section-heading">
+        <p class="section-eyebrow">Educación</p>
+        <h3>Formación y certificaciones</h3>
+      </div>
+      <div class="timeline">
+        <!-- Cada bloque editable -->
+        <article>
+          <h4>Ingeniería en Sistemas</h4>
+          <span>Universidad XYZ · 2015 - 2019</span>
+          <p>Proyectos con enfoque en arquitectura cliente-servidor y bases de datos.</p>
+        </article>
+        <article>
+          <h4>Certificación Java SE 11 Developer</h4>
+          <span>Oracle · 2021</span>
+          <p>Domino profundidades de la plataforma Java, concurrencia y seguridad.</p>
+        </article>
+        <article>
+          <h4>Curso avanzado en Android moderno</h4>
+          <span>Platzi · 2022</span>
+          <p>Construcción de apps multiplataforma con patrones Clean Architecture.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="cv" class="panel cv-panel animate-on-scroll fade-left">
+      <div class="cv-card">
+        <div>
+          <p class="section-eyebrow">Currículum</p>
+          <h3>Descarga mi CV completo</h3>
+          <p>Incluye experiencia detallada, logros cuantificables y métricas de impacto.</p>
+        </div>
+        <div class="cv-actions">
+          <a class="btn btn-primary" href="assets/docs/cv.pdf" download>
+            <i class="fa-solid fa-file-arrow-down"></i>
+            Descargar CV
+          </a>
+          <span>Ruta: <strong>assets/docs/cv.pdf</strong></span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="panel animate-on-scroll fade-right">
+      <div class="section-heading">
+        <p class="section-eyebrow">Contacto</p>
+        <h3>Hablemos</h3>
+      </div>
+      <div class="contact-grid">
+        <article>
+          <!-- Datos editables -->
+          <h4>Email</h4>
+          <p>jerem.desarrollador@email.com</p>
+        </article>
+        <article>
+          <h4>Teléfono</h4>
+          <p>+593 99 000 0000</p>
+        </article>
+        <article>
+          <h4>Ubicación</h4>
+          <p>Quito, Ecuador</p>
+        </article>
+        <article>
+          <h4>LinkedIn</h4>
+          <p><a href="https://www.linkedin.com" target="_blank" rel="noreferrer">linkedin.com/in/jerem</a></p>
+        </article>
+        <article>
+          <h4>GitHub</h4>
+          <p><a href="https://github.com" target="_blank" rel="noreferrer">github.com/jerem</a></p>
+        </article>
+      </div>
+      <a class="btn btn-outline" href="mailto:jerem.desarrollador@email.com">
+        <i class="fa-solid fa-paper-plane"></i>
+        Enviar mensaje
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Jerem Herrera · Todos los derechos reservados</p>
+  </footer>
+
+  <button id="scrollTop" class="scroll-top" aria-label="Volver arriba">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="js/main.js" type="module"></script>
+</body>
+</html>
+

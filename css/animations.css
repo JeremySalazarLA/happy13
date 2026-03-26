@@ -1,0 +1,47 @@
+﻿.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.animate-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-right {
+  transform: translateX(-30px);
+}
+
+.fade-right.visible {
+  transform: translateX(0);
+}
+
+.fade-left {
+  transform: translateX(30px);
+}
+
+.fade-left.visible {
+  transform: translateX(0);
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 rgba(255, 46, 99, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 40px rgba(255, 46, 99, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 rgba(255, 46, 99, 0);
+  }
+}
+
+.hero-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  animation: pulse 4s ease infinite;
+}
